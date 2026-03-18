@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Farzeen | Futuristic Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons for UI -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+    <!-- ===  BACKGROUND ELEMENTS === -->
+    <div class="parallax-wrapper" data-speed="0.15">
+        <div class="bg-shape shape-1"></div>
+    </div>
+    <div class="parallax-wrapper" data-speed="0.25">
+        <div class="bg-shape shape-2"></div>
+    </div>
+    <div class="parallax-wrapper" data-speed="0.1">
+        <div class="bg-shape shape-3"></div>
+    </div>
+
+    <!-- === NAVIGATION BAR === -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">MF<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="ph ph-sun"></i>
+            </button>
+
+            <button class="mobile-menu-btn d-none">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- === HERO SECTION === -->
+        <section id="home" class="section hero-section">
+            <div class="hero-content reveal">
+                <div class="glass-panel profile-badge">
+                    <i class="ph ph-terminal-window"></i> Game Developer | Web Engineer | Entrepreneur
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Mohammed Farzeen:</span><br>
+                    Engineering the Future.
+                </h1>
+                <p class="hero-subtitle">
+                    A versatile Digital Architect specializing in UI/UX Design, Web Development, and Game Design. Beyond
+                    the code, I serve as a IT Assistant, ensuring technical operations and high-performance
+                    infrastructure for corporate environments.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary glass-panel">Explore Work</a>
+                    <a href="#contact" class="btn btn-outline glass-panel">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal delayed-1">
+                <div class="hero-rings-container">
+                    <!-- Concentric Rings Background -->
+                    <div class="ring outer-ring"></div>
+                    <div class="ring middle-ring"></div>
+                    <div class="ring inner-ring">
+                        <!-- Image -->
+                        <div class="profile-img-wrapper">
+                            <img src="images/IMAGE1.PNG.jpeg" alt="Mohammed Farzeen" class="profile-img">
+                        </div>
+
+                        <!-- Flag -->
+                        <div class="emblem-wrapper">
+                            <img src="images/FLAG.jpg" alt="Digital Emblem" class="digital-emblem">
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="hero-name-plate glass-panel">
+                    <h2 class="hero-name">MOHAMMED FARZEEN</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- === ABOUT SECTION === -->
+        <section id="about" class="section about-section">
+            <div class="section-header reveal">
+                <h2>About <span class="accent">Me</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-panel about-card reveal delayed-1">
+                    <div class="card-icon"><i class="ph ph-code"></i></div>
+                    <h3>Technical Innovator</h3>
+                    <p>
+                        Expert in crafting immersive digital ecosystems using the MERN stack, Python, and Unity.
+                        From architecting intelligent machine learning models and scalable web platforms to designing high-fidelity UI/UX and interactive 3D games,
+                        I build high-performance solutions that merge technical complexity with seamless user experiences.
+                    </p>
+                </div>
+
+                <div class="glass-panel about-card reveal delayed-2">
+                    <div class="card-icon"><i class="ph ph-buildings"></i></div>
+                    <h3>Business Strategist</h3>
+                    <p>
+                        Beyond the IDE, I provide dedicated IT support and systems management for prominent nurseries in Sharjah,
+                        ensuring seamless technical infrastructure. My experience also extends to launching and scaling an independent e-commerce venture,
+                        where I bridge the gap between technical architecture and digital commerce growth.
+                    </p>
+                </div>
+
+                <div class="glass-panel about-card reveal delayed-3">
+                    <div class="card-icon"><i class="ph ph-paint-brush-broad"></i></div>
+                    <h3>Digital Ethics</h3>
+                    <p>
+                        Through in-depth research and high-level panel debates on automation,
+                        I have gained a specialized understanding of AI ethics and the intersection of machine creativity and human expression.
+                        I leverage this knowledge to navigate the evolving relationship between AI and human intelligence in the modern economy.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- === FEATURED PROJECTS SECTION === -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header reveal">
+                <h2>Featured <span class="accent">Projects</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- 1 -->
+                <div class="glass-panel project-card reveal delayed-1">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-airplane-tilt"></i></div></div>
+                    <div class="project-info">
+                        <h3>Visaro Website | Website</h3>
+                        <p>A comprehensive Premium Visa Booking Platform built on the MERN stack. Features complex global routing, responsive UI, and secure data handling.</p>
+                        <ul class="project-tags"><li>MongoDB</li><li>Express</li><li>React</li><li>Node.js</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=oHAEFxxEGjU" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://github.com/DC-BSU-RAK/assignment-100-tomorrow-s-web-itzfrzin.git" class="btn-outline glass-panel icon-link" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="glass-panel project-card reveal delayed-2">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-chart-line-up"></i></div></div>
+                    <div class="project-info">
+                        <h3>Food Price Predictor | Machine Learning</h3>
+                        <p>Advanced predictive model analyzing historical data to forecast future food prices globally with deep learning.</p>
+                        <ul class="project-tags"><li>Python</li><li>TensorFlow</li><li>Scikit-Learn</li><li>Pandas</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=LcFTr_g8SAA" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://www.kaggle.com/code/farzeen1234/global-food-price-predictor" class="btn-outline glass-panel icon-link" title="Kaggle">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.089-2.62 2.466v3.547c0 .215-.115.324-.342.324H4.181c-.228 0-.342-.109-.342-.324V.342c0-.228.114-.342.342-.342H6.77c.228 0 .342.114.342.342v13.349l6.57-7.279c.164-.176.34-.264.527-.264h3.111c.189 0 .284.053.284.155 0 .041-.013.084-.038.127l-5.594 6.136 7.425 8.788c.036.046.054.1.054.16z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="glass-panel project-card reveal delayed-3">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-student"></i></div></div>
+                    <div class="project-info">
+                        <h3>ANNS GROUP of Nurseries | Website</h3>
+                        <p>A modern educational platform streamlining enrollment processes and keeping parents connected with high-performance infrastructure.</p>
+                        <ul class="project-tags"><li>React</li><li>JavaScript</li><li>CSS</li><li>HTML</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=MfC5wEBN_Kc" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://github.com/jeromjb/al-nahdah-nursery-new-" class="btn-outline glass-panel icon-link" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                            <a href="https://alnahdah-nursery.vercel.app/" class="btn-outline glass-panel icon-link" title="Live Site"><i class="ph ph-globe"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="glass-panel project-card reveal delayed-1">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-calculator"></i></div></div>
+                    <div class="project-info">
+                        <h3>NAN Calculator | Spirit Animal Finder | Android Studio</h3>
+                        <p>A quirky Android application integrating mathematical calculations with a creative logic engine to determine your spirit animal.</p>
+                        <ul class="project-tags"><li>Java</li><li>Android Studio</li><li>XML</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=VSTyNZ04OqY" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="glass-panel project-card reveal delayed-2">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-device-mobile"></i></div></div>
+                    <div class="project-info">
+                        <h3>MultiPage App | Android Studio</h3>
+                        <p>A fully responsive MultiPage Android App demonstrating clean navigation architecture and seamless view transitions.</p>
+                        <ul class="project-tags"><li>Android</li><li>Java</li><li>UI/UX</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=RUTZkt0qpwg" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="glass-panel project-card reveal delayed-3">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-chat-circle-dots"></i></div></div>
+                    <div class="project-info">
+                        <h3>OrderMyBoba |Chatbot</h3>
+                        <p>An intelligent conversational agent built to streamline order requests and automate customer interactions efficiently.</p>
+                        <ul class="project-tags"><li>NLP</li><li>Python</li><li>Node.js</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=bImV2jfLFRo" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="glass-panel project-card reveal delayed-1">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-watch"></i></div></div>
+                    <div class="project-info">
+                        <h3>Horology | Website</h3>
+                        <p>An elegant, high-end e-commerce concept for luxury timepieces highlighting glassmorphism UI and fluid Web Component integration.</p>
+                        <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>WebGL</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=OXr5y5LAA2I" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://github.com/mo-farzeen/Horology-Watch-Website-Main.git" class="btn-outline glass-panel icon-link" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                            <a href="https://mo-farzeen.github.io/Horology-Watch-Website-Main/" class="btn-outline glass-panel icon-link" title="Live Site"><i class="ph ph-globe"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="glass-panel project-card reveal delayed-2">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-cube"></i></div></div>
+                    <div class="project-info">
+                        <h3>The Final Ascent | 3D UNITY GAME</h3>
+                        <p>An immersive 3D adventure game built in Unity, showcasing complex level design, physics simulations, and custom C# scripting.</p>
+                        <ul class="project-tags"><li>Unity</li><li>C#</li><li>3D Modeling</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=KYxicSpJogQ" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://itzfrzin.itch.io/the-final-ascent" class="btn-outline glass-panel icon-link" title="Itch.io">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.137 3.328a2.64 2.64 0 0 0-2.346-1.579H5.21a2.64 2.64 0 0 0-2.346 1.579L1.085 8.019a2.536 2.536 0 0 0-.019.24A4.316 4.316 0 0 0 4.67 12.333a4.34 4.34 0 0 0 2.664-.913 4.305 4.305 0 0 0 2.68 1.052 4.305 4.305 0 0 0 2.68-1.052 4.305 4.305 0 0 0 2.68 1.052 4.305 4.305 0 0 0 2.68-1.052 4.34 4.34 0 0 0 2.664.913 4.316 4.316 0 0 0 3.605-4.075 2.536 2.536 0 0 0-.019-.24l-1.78-4.69H21.137zm-2.127 10.957a2.651 2.651 0 0 1-2.012-.907 5.923 5.923 0 0 1-5 2.228 5.923 5.923 0 0 1-5-2.228 2.651 2.651 0 0 1-2.012.907v4.619a3.3 3.3 0 0 0 3.298 3.297h10.726a3.3 3.3 0 0 0 3.298-3.297v-4.619z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="glass-panel project-card reveal delayed-3">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-browsers"></i></div></div>
+                    <div class="project-info">
+                        <h3>Stylehive | Website</h3>
+                        <p>A comprehensive full-stack fashion retail platform emphasizing modern web design, responsive layouts, and robust backend handling.</p>
+                        <ul class="project-tags"><li>MERN</li><li>CSS</li><li>Web Design</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=AtIqsLpYcQ0" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://github.com/itzfrzin/stylehivefinalgithub.io.git" class="btn-outline glass-panel icon-link" title="GitHub"><i class="ph ph-github-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="glass-panel project-card reveal delayed-1">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-hamburger"></i></div></div>
+                    <div class="project-info">
+                        <h3>Burgerino | UX Design | App</h3>
+                        <p>A pixel-perfect UX/UI design concept for a minimalist burger delivery application focusing on intuitive user flows and high conversion mapping.</p>
+                        <ul class="project-tags"><li>App</li><li>UX Design</li><li>Prototyping</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=7WD93-IxyEU" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="glass-panel project-card reveal delayed-2">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-game-controller"></i></div></div>
+                    <div class="project-info">
+                        <h3>Treasure Hunt | Bitsy Game</h3>
+                        <p>A charming, bite-sized narrative adventure built using the Bitsy Game Maker, proving that rich storytelling can thrive inside an ultra-minimalist game engine.</p>
+                        <ul class="project-tags"><li>Bitsy</li><li>Game Design</li><li>Pixel Art</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=ZeQZPsnLyf0" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                            <a href="https://itzfrzin.itch.io/treasure-hunt" class="btn-outline glass-panel icon-link" title="Itch.io">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.137 3.328a2.64 2.64 0 0 0-2.346-1.579H5.21a2.64 2.64 0 0 0-2.346 1.579L1.085 8.019a2.536 2.536 0 0 0-.019.24A4.316 4.316 0 0 0 4.67 12.333a4.34 4.34 0 0 0 2.664-.913 4.305 4.305 0 0 0 2.68 1.052 4.305 4.305 0 0 0 2.68-1.052 4.305 4.305 0 0 0 2.68 1.052 4.305 4.305 0 0 0 2.68-1.052 4.34 4.34 0 0 0 2.664.913 4.316 4.316 0 0 0 3.605-4.075 2.536 2.536 0 0 0-.019-.24l-1.78-4.69H21.137zm-2.127 10.957a2.651 2.651 0 0 1-2.012-.907 5.923 5.923 0 0 1-5 2.228 5.923 5.923 0 0 1-5-2.228 2.651 2.651 0 0 1-2.012.907v4.619a3.3 3.3 0 0 0 3.298 3.297h10.726a3.3 3.3 0 0 0 3.298-3.297v-4.619z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="glass-panel project-card reveal delayed-3">
+                    <div class="project-img-wrapper"><div class="img-placeholder"><i class="ph ph-robot"></i></div></div>
+                    <div class="project-info">
+                        <h3>The Future of Work in the Age of Automation Debate</h3>
+                        <p>An in-depth panel debate exploring how the relationship between humans and machines will evolve as automation transforms modern industries.</p>
+                        <ul class="project-tags"><li>AI Ethics</li><li>Research</li><li>Public Speaking</li><li>Tech Strategy</li></ul>
+                        <div class="project-links">
+                            <a href="https://www.youtube.com/watch?v=AAGc-52lbZM" target="_blank" rel="noopener noreferrer" class="btn-outline glass-panel icon-link" title="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === SKILLS & ARSENAL SECTION === -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header reveal">
+                <h2>Technical <span class="accent">Arsenal</span></h2>
+                <div class="separator"></div>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-ring reveal delayed-1" data-percent="90">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="skill-content">
+                        <i class="ph ph-file-py"></i>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-ring reveal delayed-2" data-percent="95">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="skill-content">
+                        <i class="ph ph-file-js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-ring reveal delayed-3" data-percent="85">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="skill-content">
+                        <i class="ph ph-atom"></i>
+                        <span>React</span>
+                    </div>
+                </div>
+
+                <div class="skill-ring reveal delayed-4" data-percent="88">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="skill-content">
+                        <i class="ph ph-cube"></i>
+                        <span>Node.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-ring reveal delayed-5" data-percent="80">
+                    <svg viewBox="0 0 100 100">
+                        <circle class="bg" cx="50" cy="50" r="45"></circle>
+                        <circle class="progress" cx="50" cy="50" r="45"></circle>
+                    </svg>
+                    <div class="skill-content">
+                        <i class="ph ph-faders"></i>
+                        <span>Digital Art</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- === CONTACT SECTION === -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header reveal">
+                <h2>Get in <span class="accent">Touch</span></h2>
+                <div class="separator"></div>
+                <p class="contact-subtitle">Whether it's for enterprise solutions, developmental collaboration, or art
+                    research, feel free to reach out.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="glass-panel contact-info reveal delayed-1">
+                    <h3>Contact Information</h3>
+                    <p>Ready to engineer the future together? Drop a message and let's start a conversation.</p>
+
+                    <ul class="contact-details">
+                        <li>
+                            <a href="mailto:farzeenr010@gmail.com"
+                                style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 10px;">
+                                <i class="ph ph-envelope-simple"></i>
+                                <span>farzeenr010@gmail.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            <span>Sharjah, UAE / Global</span>
+                        </li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/mohammed-farzeen010" class="social-icon"><i
+                                class="ph ph-linkedin-logo"></i></a>
+                        <a href="https://github.com/itzfrzin" class="social-icon"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://x.com/fa95697" class="social-icon"><i class="ph ph-twitter-logo"></i></a>
+                        <a href="https://www.instagram.com/itz_frzin" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="https://wa.me/971563993150" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="ph ph-whatsapp-logo"></i></a>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="glass-panel contact-form reveal delayed-2">
+                    <div class="input-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="name@example.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="How can we collaborate?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i
+                            class="ph ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- === FOOTER === -->
+    <footer class="glass-footer">
+        <p>&copy; 2026 Mohammed Farzeen. Professional Portfolio.</p>
+    </footer>
+
+    <!-- === MESSAGE === -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-icon">
+                <i class="ph ph-check-circle"></i>
+            </div>
+            <h3 class="modal-heading">Message Received!</h3>
+            <p class="modal-subtext">Thanks for getting in touch, Mohammed Farzeen will get back to you soon.</p>
+            <button id="closeModal" class="btn modal-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
